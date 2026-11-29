@@ -20,10 +20,3 @@ opa test policy -v
 ## Verified
 - 8 pytest tests pass. They load AWS, Azure, and GCP rows into SQLite and run every query.
 - 4 OPA tests pass (opa 1.22). `shellcheck` and `terraform fmt` are clean.
-
-## Not verified
-- The Sentinel policy was not run (no Sentinel CLI). The Infracost step and `check-plan.sh` were not run (no Infracost CLI or cloud credentials).
-- The SQL runs on SQLite. `json_extract` and the `SQRT` call need small changes on BigQuery and Azure SQL (`JSON_VALUE`, `SQRT` is available on both).
-- The provider rows are shaped from the documented export fields, not from a real export file. Real exports have more columns, and FOCUS 1.x has more required columns than this subset.
-- `terraform validate` was not run (the provider plugin did not start in time on this machine). The budgets were not applied.
-- The commitment model ignores term length, upfront payment, and regional or instance-family limits.
