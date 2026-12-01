@@ -1,4 +1,4 @@
-# finops-policy-lab
+# finops-policy
 
 **Live site:** [https://gerardrecinto.github.io/finops-policy/](https://gerardrecinto.github.io/finops-policy/)
 
