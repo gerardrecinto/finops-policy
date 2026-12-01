@@ -1,5 +1,7 @@
 # finops-policy-lab
 
+**Live site:** [https://gerardrecinto.github.io/finops-policy/](https://gerardrecinto.github.io/finops-policy/)
+
 Normalize cloud bills to the FOCUS column set, query them with SQL, size commitments, and stop expensive changes before apply.
 
 | Piece | Files |
