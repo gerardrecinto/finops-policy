@@ -1,0 +1,5 @@
+provider,vcpu,ram_gb,nvme_tb,rent_month
+ovh,32,256,7.68,420
+hetzner,32,256,7.68,285
+latitude,32,256,7.68,390
+equinix,32,256,7.68,610

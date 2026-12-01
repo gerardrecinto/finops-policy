@@ -1,0 +1,7 @@
+server_id,provider,workload,vcpu,ram_gb,nvme_tb,rent_month,capex,amortize_months,watts,age_months
+edge-nyc-01,ovh,rpc,32,256,7.68,420,,,,
+edge-nyc-02,ovh,rpc,32,256,7.68,420,,,,
+edge-fra-01,hetzner,rpc,32,256,7.68,285,,,,
+idx-col-01,owned,indexer,64,512,30.72,,14500,48,650,40
+idx-col-02,owned,indexer,64,512,30.72,,14500,48,650,40
+old-col-07,owned,indexer,16,128,3.84,,6200,48,380,52
